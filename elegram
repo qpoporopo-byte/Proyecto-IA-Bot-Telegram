@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width,initial-scale=1.0" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="n8n:config:rest-endpoint" content="cmVzdA=="><meta name="n8n:config:sentry" content="eyJkc24iOiJodHRwczovLzNhODQ4ZDc3ZTEwNGZhNDFmMjczNWExZDNhMWVmOGU3QG8xNDIwODc1LmluZ2VzdC51cy5zZW50cnkuaW8vNDUwMzk2MDY5OTI3MzIxNiIsImVudmlyb25tZW50IjoicHJvZHVjdGlvbiIsInNlcnZlck5hbWUiOiJlMGxpemFiZXRoIiwicmVsZWFzZSI6Im44bkAyLjIxLjcifQ==">
+		<link rel="stylesheet" href="/static/prefers-color-scheme.css">
+		<script src="/static/base-path.js" type="text/javascript"></script>
+		<script src="/static/posthog.init.js" type="text/javascript"></script>
+
+		<title>n8n.io - Workflow Automation</title>
+		<script type="module" crossorigin src="/assets/index-DBOCQDJ3.js"></script>
+		<link rel="modulepreload" crossorigin href="/assets/_plugin-vue_export-helper-SV22ggfu.js">
+		<link rel="modulepreload" crossorigin href="/assets/chunk-W0KMVFoz.js">
+		<link rel="modulepreload" crossorigin href="/assets/vue.runtime.esm-bundler-ZcYb6guX.js">
+		<link rel="modulepreload" crossorigin href="/assets/_MapCache-CUZfJGlE.js">
+		<link rel="modulepreload" crossorigin href="/assets/get-CYAdvejZ.js">
+		<link rel="modulepreload" crossorigin href="/assets/CalendarDate-Bs259nsZ.js">
+		<link rel="modulepreload" crossorigin href="/assets/core-CrhwbppI.js">
+		<link rel="modulepreload" crossorigin href="/assets/empty-BhG0pXiQ.js">
+		<link rel="modulepreload" crossorigin href="/assets/sanitize-html-DQ66aDJr.js">
+		<link rel="modulepreload" crossorigin href="/assets/en-UvgTU3sz.js">
+		<link rel="modulepreload" crossorigin href="/assets/src-BK3rppDv.js">
+		<link rel="modulepreload" crossorigin href="/assets/dist-BXK3YhHI.js">
+		<link rel="modulepreload" crossorigin href="/assets/dist-DLprcoMM.js">
+		<link rel="modulepreload" crossorigin href="/assets/dist-yrk8yHIZ.js">
+		<link rel="modulepreload" crossorigin href="/assets/merge-DvFuMj-3.js">
+		<link rel="modulepreload" crossorigin href="/assets/expression-runtime-stub-C8jgFbNM.js">
+		<link rel="modulepreload" crossorigin href="/assets/constants-FkG9hXDZ.js">
+		<link rel="modulepreload" crossorigin href="/assets/useRootStore-C2cvYmnX.js">
+		<link rel="modulepreload" crossorigin href="/assets/settings.store-Dt122KRG.js">
+		<link rel="modulepreload" crossorigin href="/assets/dateformat-xDGNx6Y2.js">
+		<link rel="modulepreload" crossorigin href="/assets/_baseOrderBy-DjKOu8RD.js">
+		<link rel="modulepreload" crossorigin href="/assets/useDebounce-Dk3aVCuk.js">
+		<link rel="modulepreload" crossorigin href="/assets/users.store-CXr8C4KA.js">
+		<link rel="modulepreload" crossorigin href="/assets/useExternalHooks-BwZHdPsp.js">
+		<link rel="modulepreload" crossorigin href="/assets/useStyles-CPQnJC8P.js">
+		<link rel="modulepreload" crossorigin href="/assets/useToast-BCkEn2W3.js">
+		<link rel="modulepreload" crossorigin href="/assets/FileSaver.min-BuiVWH31.js">
+		<link rel="modulepreload" crossorigin href="/assets/core-B3zDej5i.js">
+		<link rel="modulepreload" crossorigin href="/assets/core-BgBBJcGQ.js">
+		<link rel="modulepreload" crossorigin href="/assets/xml-CepWm8F4.js">
+		<link rel="modulepreload" crossorigin href="/assets/_virtual_node-popularity-data-CVlPD7UA.js">
+		<link rel="modulepreload" crossorigin href="/assets/nodeIcon-D_vCclU0.js">
+		<link rel="modulepreload" crossorigin href="/assets/cloudPlan.store-Osxk-YVe.js">
+		<link rel="modulepreload" crossorigin href="/assets/templates.store-B7aQjPuz.js">
+		<link rel="modulepreload" crossorigin href="/assets/canvas.utils-BswnfrjX.js">
+		<link rel="modulepreload" crossorigin href="/assets/canvas.eventBus-DCw0uwyn.js">
+		<link rel="modulepreload" crossorigin href="/assets/VueMarkdown-BzrVZnr0.js">
+		<link rel="modulepreload" crossorigin href="/assets/useDocumentTitle-C0zTGi5I.js">
+		<link rel="modulepreload" crossorigin href="/assets/overlay-BoFv-kDd.js">
+		<link rel="modulepreload" crossorigin href="/assets/useMessage-D6S-DH-i.js">
+		<link rel="modulepreload" crossorigin href="/assets/dist-CAfY5POf.js">
+		<link rel="modulepreload" crossorigin href="/assets/event-bus-BKLOKQnY.js">
+		<link rel="modulepreload" crossorigin href="/assets/useCodeDiff-DVsZ2SUO.js">
+		<link rel="modulepreload" crossorigin href="/assets/focusPanel.store-BKmYu-eQ.js">
+		<link rel="modulepreload" crossorigin href="/assets/builder.store-ZOHx4fEH.js">
+		<link rel="modulepreload" crossorigin href="/assets/useWorkflowState-CYcpPURe.js">
+		<link rel="modulepreload" crossorigin href="/assets/usePinnedData-CE3UWY1r.js">
+		<link rel="modulepreload" crossorigin href="/assets/executions.store-DiW6QtC_.js">
+		<link rel="modulepreload" crossorigin href="/assets/setupPanel.store-BzbBdVqP.js">
+		<link rel="modulepreload" crossorigin href="/assets/templateTransforms-Bs-9uiKy.js">
+		<link rel="modulepreload" crossorigin href="/assets/useCanvasOperations-C71eRz36.js">
+		<link rel="modulepreload" crossorigin href="/assets/uniqBy-YP0Ybo88.js">
+		<link rel="modulepreload" crossorigin href="/assets/NDVEmptyState-XQUw3NhK.js">
+		<link rel="modulepreload" crossorigin href="/assets/vue-json-pretty-DrGYbBXb.js">
+		<link rel="modulepreload" crossorigin href="/assets/expressions-CYcD19MP.js">
+		<link rel="modulepreload" crossorigin href="/assets/retry-DLGQ4dSR.js">
+		<link rel="modulepreload" crossorigin href="/assets/pushConnection.store-DJyyjkDV.js">
+		<link rel="modulepreload" crossorigin href="/assets/useRunWorkflow-DDLuQ2xi.js">
+		<link rel="modulepreload" crossorigin href="/assets/collaboration.store-DdnUBnZS.js">
+		<link rel="modulepreload" crossorigin href="/assets/useClipboard-B1M9IUMm.js">
+		<link rel="modulepreload" crossorigin href="/assets/useInjectWorkflowId-DY8XQB7S.js">
+		<link rel="modulepreload" crossorigin href="/assets/assistant.store-BTnxvuHb.js">
+		<link rel="modulepreload" crossorigin href="/assets/chatPanel.store-COaOqpjj.js">
+		<link rel="modulepreload" crossorigin href="/assets/dateFormatter-DEW-V723.js">
+		<link rel="modulepreload" crossorigin href="/assets/useExecutionHelpers-C0NUk39l.js">
+		<link rel="modulepreload" crossorigin href="/assets/externalSecrets.ee.store-CEBj9fjd.js">
+		<link rel="modulepreload" crossorigin href="/assets/RunDataHtml-yLJpqAZd.js">
+		<link rel="modulepreload" crossorigin href="/assets/theme-JBlbTAIl.js">
+		<link rel="modulepreload" crossorigin href="/assets/RunData-D5Kw9HQg.js">
+		<link rel="modulepreload" crossorigin href="/assets/exports-C7FWCTIq.js">
+		<link rel="modulepreload" crossorigin href="/assets/comlink-Cu7GtqP1.js">
+		<link rel="modulepreload" crossorigin href="/assets/flatten-BcefIC6x.js">
+		<link rel="modulepreload" crossorigin href="/assets/date-picker-ClJbedh3.js">
+		<link rel="modulepreload" crossorigin href="/assets/dialog-C6LY9jhg.js">
+		<link rel="modulepreload" crossorigin href="/assets/Draggable-BGXP59sz.js">
+		<link rel="modulepreload" crossorigin href="/assets/NodeIcon-Brih1BM5.js">
+		<link rel="modulepreload" crossorigin href="/assets/useCalloutHelpers-BYJkgO2R.js">
+		<link rel="modulepreload" crossorigin href="/assets/useTelemetryContext-mw-wJfrE.js">
+		<link rel="modulepreload" crossorigin href="/assets/TextWithHighlights-C8CD6Fge.js">
+		<link rel="modulepreload" crossorigin href="/assets/VirtualSchema-CXi72D89.js">
+		<link rel="modulepreload" crossorigin href="/assets/vue-C6RrCZ-n.js">
+		<link rel="modulepreload" crossorigin href="/assets/vuedraggable.umd-mHpEBbo-.js">
+		<link rel="modulepreload" crossorigin href="/assets/useAiGateway-DnsMTV5W.js">
+		<link rel="modulepreload" crossorigin href="/assets/CredentialIcon-BF9wx1TZ.js">
+		<link rel="modulepreload" crossorigin href="/assets/useQuickConnect-BzTn6Zfd.js">
+		<link rel="modulepreload" crossorigin href="/assets/useEnvFeatureFlag-CGLHKsbt.js">
+		<link rel="modulepreload" crossorigin href="/assets/useDynamicCredentials-FB4r1m24.js">
+		<link rel="modulepreload" crossorigin href="/assets/NodeCredentials--137vvdl.js">
+		<link rel="modulepreload" crossorigin href="/assets/RedactedDataState-CXbX2fHm.js">
+		<link rel="modulepreload" crossorigin href="/assets/ParameterInputList-FYjBtJn_.js">
+		<link rel="modulepreload" crossorigin href="/assets/chart-CZICNCO3.js">
+		<link rel="modulepreload" crossorigin href="/assets/col-CcUarY8Q.js">
+		<link rel="modulepreload" crossorigin href="/assets/useFreeAiCredits-DZr9rX6J.js">
+		<link rel="modulepreload" crossorigin href="/assets/dataTable.store-sz_TLcBu.js">
+		<link rel="modulepreload" crossorigin href="/assets/semver-BqpGSf1a.js">
+		<link rel="modulepreload" crossorigin href="/assets/communityNodes.store-D5N6BUcn.js">
+		<link rel="modulepreload" crossorigin href="/assets/CommunityNodeUpdateInfo-C-eBUaRt.js">
+		<link rel="modulepreload" crossorigin href="/assets/ContactAdministratorToInstall-DpfoPvet.js">
+		<link rel="modulepreload" crossorigin href="/assets/useActions-CL5JlWnZ.js">
+		<link rel="modulepreload" crossorigin href="/assets/NodeSettings-ZZmaQ16C.js">
+		<link rel="modulepreload" crossorigin href="/assets/banners.store-CHyC38Gd.js">
+		<link rel="modulepreload" crossorigin href="/assets/sso.store-BlyOat1p.js">
+		<link rel="modulepreload" crossorigin href="/assets/roles.store-CMS2niOP.js">
+		<link rel="modulepreload" crossorigin href="/assets/versions.store-c1cuiArp.js">
+		<link rel="modulepreload" crossorigin href="/assets/constants-BsgKhODg.js">
+		<link rel="modulepreload" crossorigin href="/assets/constants-BBRwNZGq.js">
+		<link rel="modulepreload" crossorigin href="/assets/constants-aiRdteap.js">
+		<link rel="modulepreload" crossorigin href="/assets/mcp.constants-DLbmgdUc.js">
+		<link rel="modulepreload" crossorigin href="/assets/insights.constants-Ci81lDpT.js">
+		<link rel="modulepreload" crossorigin href="/assets/insights.utils-D_l0TKnL.js">
+		<link rel="modulepreload" crossorigin href="/assets/insights.store-DNGwDTNs.js">
+		<link rel="modulepreload" crossorigin href="/assets/router-CUkNGgPC.js">
+		<link rel="modulepreload" crossorigin href="/assets/_initCloneObject-rqElfQ7j.js">
+		<link rel="modulepreload" crossorigin href="/assets/table-DEb_2-jY.js">
+		<link rel="modulepreload" crossorigin href="/assets/radio-RNb9R63a.js">
+		<link rel="modulepreload" crossorigin href="/assets/values-Dfo7M5OS.js">
+		<link rel="modulepreload" crossorigin href="/assets/shuffle-DMlnR6tz.js">
+		<link rel="modulepreload" crossorigin href="/assets/orderBy-BQMsVpvP.js">
+		<link rel="modulepreload" crossorigin href="/assets/TimeAgo-XAcrOXoE.js">
+		<link rel="modulepreload" crossorigin href="/assets/ContextMenuTrigger-ClEXL7QX.js">
+		<link rel="modulepreload" crossorigin href="/assets/KeyboardShortcutTooltip-CSosUI_s.js">
+		<link rel="modulepreload" crossorigin href="/assets/useKeybindings-Vzp4NSb7.js">
+		<link rel="modulepreload" crossorigin href="/assets/chatHubPanel.store-DjTX-178.js">
+		<link rel="modulepreload" crossorigin href="/assets/useNodeCreatorShortcutCoachmark-BmbKVlN-.js">
+		<link rel="modulepreload" crossorigin href="/assets/useCanvasMapping-_mMo0MRi.js">
+		<link rel="modulepreload" crossorigin href="/assets/WorkflowDiffView-CeH-bQ5c.js">
+		<link rel="modulepreload" crossorigin href="/assets/fileUtils-CLE7ajEG.js">
+		<link rel="modulepreload" crossorigin href="/assets/chat.utils-L4VcJf41.js">
+		<link rel="modulepreload" crossorigin href="/assets/chat.store-BVH5HYmN.js">
+		<link rel="modulepreload" crossorigin href="/assets/ProjectIcon-Davviaum.js">
+		<link rel="modulepreload" crossorigin href="/assets/apiKeys.store-C2A2P0X6.js">
+		<link rel="modulepreload" crossorigin href="/assets/logStreaming.store-B3-0pifD.js">
+		<link rel="modulepreload" crossorigin href="/assets/useBugReporting-Bdx82QTV.js">
+		<link rel="modulepreload" crossorigin href="/assets/usage.store-C1U2HHrO.js">
+		<link rel="modulepreload" crossorigin href="/assets/CopyInput-DUMf7YC_.js">
+		<link rel="modulepreload" crossorigin href="/assets/EnterpriseEdition.ee-CxBMiGlf.js">
+		<link rel="modulepreload" crossorigin href="/assets/Modal-B1cdk8w0.js">
+		<link rel="modulepreload" crossorigin href="/assets/sortByProperty-5w6m0rqR.js">
+		<link rel="modulepreload" crossorigin href="/assets/usePageRedirectionHelper-CgRM1twk.js">
+		<link rel="modulepreload" crossorigin href="/assets/useGlobalEntityCreation-DA5fQVRX.js">
+		<link rel="modulepreload" crossorigin href="/assets/useCredentialTestInBackground-DMt-c4JR.js">
+		<link rel="modulepreload" crossorigin href="/assets/CanvasRunWorkflowButton-RD7B8J_t.js">
+		<link rel="modulepreload" crossorigin href="/assets/useActivationError-BU1iVObQ.js">
+		<link rel="modulepreload" crossorigin href="/assets/useWorkflowActivate-BG8tbUL9.js">
+		<link rel="modulepreload" crossorigin href="/assets/useWorkflowId-CfgSvxKE.js">
+		<link rel="modulepreload" crossorigin href="/assets/BaseLayout-UFHwY78q.js">
+		<link rel="modulepreload" crossorigin href="/assets/CredentialsDropdown-8MxpC8Ub.js">
+		<link rel="modulepreload" crossorigin href="/assets/CredentialPicker-CLbofcJ-.js">
+		<link rel="modulepreload" crossorigin href="/assets/SetupTemplateFormStep-CW8ZBiD5.js">
+		<link rel="modulepreload" crossorigin href="/assets/LoadingView-B-AS3luE.js">
+		<link rel="modulepreload" crossorigin href="/assets/CreditWarningBanner-AcPzfAjd.js">
+		<link rel="modulepreload" crossorigin href="/assets/instanceAiSettings.store-a_-GnQzP.js">
+		<link rel="modulepreload" crossorigin href="/assets/instanceAi.store-lX4l9h8j.js">
+		<link rel="modulepreload" crossorigin href="/assets/useMcp-BFA2_g2R.js">
+		<link rel="modulepreload" crossorigin href="/assets/ProjectCardBadge-BHba7vOL.js">
+		<link rel="modulepreload" crossorigin href="/assets/ProjectSharing-jC8804ZA.js">
+		<link rel="modulepreload" crossorigin href="/assets/auth.eventBus-BW85Q3eT.js">
+		<link rel="modulepreload" crossorigin href="/assets/folders.store-CeI-6NmR.js">
+		<link rel="modulepreload" crossorigin href="/assets/one-password-CHh4QiuK.js">
+		<link rel="modulepreload" crossorigin href="/assets/ExternalSecretsProviderConnectionSwitch.ee-BeTk3jwY.js">
+		<link rel="modulepreload" crossorigin href="/assets/SecretsProviderImage.ee-guOnF334.js">
+		<link rel="modulepreload" crossorigin href="/assets/useSecretsProviderConnection.ee-BM2-D7GO.js">
+		<link rel="modulepreload" crossorigin href="/assets/sourceControl.eventBus-m8UTRzCH.js">
+		<link rel="modulepreload" crossorigin href="/assets/useCredentialResolvers-CiwWK44X.js">
+		<link rel="modulepreload" crossorigin href="/assets/TagsDropdown-BSJ5XWCF.js">
+		<link rel="modulepreload" crossorigin href="/assets/WorkflowTagsDropdown-BBEQbQOq.js">
+		<link rel="modulepreload" crossorigin href="/assets/utils-CcjQOw9g.js">
+		<link rel="stylesheet" crossorigin href="/assets/src-BMdX3gC4.css">
+		<link rel="stylesheet" crossorigin href="/assets/useCanvasOperations-CCjgcrri.css">
+		<link rel="stylesheet" crossorigin href="/assets/NDVEmptyState-rnKuZ72v.css">
+		<link rel="stylesheet" crossorigin href="/assets/RunDataHtml-Dn-4rgtR.css">
+		<link rel="stylesheet" crossorigin href="/assets/RunData-CZsjLH1Z.css">
+		<link rel="stylesheet" crossorigin href="/assets/Draggable-B0pfmmgs.css">
+		<link rel="stylesheet" crossorigin href="/assets/NodeIcon-D_INoQMB.css">
+		<link rel="stylesheet" crossorigin href="/assets/useTelemetryContext-DP1IjWBS.css">
+		<link rel="stylesheet" crossorigin href="/assets/TextWithHighlights-CnnnTpA3.css">
+		<link rel="stylesheet" crossorigin href="/assets/VirtualSchema-DA8_ECsY.css">
+		<link rel="stylesheet" crossorigin href="/assets/CredentialIcon-D9KQZeCk.css">
+		<link rel="stylesheet" crossorigin href="/assets/NodeCredentials-De0vDnt-.css">
+		<link rel="stylesheet" crossorigin href="/assets/RedactedDataState-IehaQ3Lp.css">
+		<link rel="stylesheet" crossorigin href="/assets/ParameterInputList-Dfs-5S76.css">
+		<link rel="stylesheet" crossorigin href="/assets/CommunityNodeUpdateInfo-KmEulicE.css">
+		<link rel="stylesheet" crossorigin href="/assets/ContactAdministratorToInstall-CHK0v6tR.css">
+		<link rel="stylesheet" crossorigin href="/assets/NodeSettings-DBDI9p9S.css">
+		<link rel="stylesheet" crossorigin href="/assets/banners-CfXPQxke.css">
+		<link rel="stylesheet" crossorigin href="/assets/KeyboardShortcutTooltip-BGGBtNSO.css">
+		<link rel="stylesheet" crossorigin href="/assets/useCanvasMapping-CKmPwbHB.css">
+		<link rel="stylesheet" crossorigin href="/assets/WorkflowDiffView-AXYJbw3w.css">
+		<link rel="stylesheet" crossorigin href="/assets/ProjectIcon-DR9446m8.css">
+		<link rel="stylesheet" crossorigin href="/assets/CopyInput-BtZayXH3.css">
+		<link rel="stylesheet" crossorigin href="/assets/Modal-C00R9oLp.css">
+		<link rel="stylesheet" crossorigin href="/assets/CanvasRunWorkflowButton-MqoOLOO1.css">
+		<link rel="stylesheet" crossorigin href="/assets/BaseLayout-mLarJ6Ix.css">
+		<link rel="stylesheet" crossorigin href="/assets/CredentialsDropdown-Dn-snpCx.css">
+		<link rel="stylesheet" crossorigin href="/assets/CredentialPicker-BjcfGVK6.css">
+		<link rel="stylesheet" crossorigin href="/assets/SetupTemplateFormStep-3ogHiUKu.css">
+		<link rel="stylesheet" crossorigin href="/assets/LoadingView-DYCNmVIf.css">
+		<link rel="stylesheet" crossorigin href="/assets/CreditWarningBanner-Dg9dokHb.css">
+		<link rel="stylesheet" crossorigin href="/assets/ProjectCardBadge-CPGb5FR4.css">
+		<link rel="stylesheet" crossorigin href="/assets/ProjectSharing-DHoWOCEa.css">
+		<link rel="stylesheet" crossorigin href="/assets/ExternalSecretsProviderConnectionSwitch-CkTWLm8f.css">
+		<link rel="stylesheet" crossorigin href="/assets/useCredentialResolvers-CA1O2PID.css">
+		<link rel="stylesheet" crossorigin href="/assets/TagsDropdown-BhpNFWHz.css">
+		<link rel="stylesheet" crossorigin href="/assets/index-C65dgQ6E.css">
+		<script type="module">import'data:text/javascript,if(!import.meta.resolve)throw Error("import.meta.resolve not supported")';import.meta.url;import("_").catch(()=>1);(async function*(){})().next();window.__vite_is_modern_browser=true</script>
+		<script type="module">!function(){if(window.__vite_is_modern_browser)return;console.warn("vite: loading legacy chunks, syntax error above and the same error below should be ignored");var e=document.getElementById("vite-legacy-polyfill"),n=document.createElement("script");n.src=e.src,n.onload=function(){System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))},document.body.appendChild(n)}();</script>
+	</head>
+	<body>
+		<noscript>
+			<strong
+				>We're sorry but the n8n Editor-UI doesn't work properly without JavaScript enabled. Please
+				enable it to continue.</strong
+			>
+		</noscript>
+		<div id="app"></div>
+		<script nomodule>!function(){var e=document,t=e.createElement("script");if(!("noModule"in t)&&"onbeforeload"in t){var n=!1;e.addEventListener("beforeload",(function(e){if(e.target===t)n=!0;else if(!e.target.hasAttribute("nomodule")||!n)return;e.preventDefault()}),!0),t.type="module",t.src=".",e.head.appendChild(t),t.remove()}}();</script>
+		<script nomodule crossorigin id="vite-legacy-polyfill" src="/assets/polyfills-legacy-Cehf7ByH.js"></script>
+		<script nomodule crossorigin id="vite-legacy-entry" data-src="/assets/index-legacy-DtFReeNw.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>
+	</body>
+</html>
